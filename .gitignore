@@ -1,0 +1,9 @@
+/data/
+*.db*
+*.sqlite*
+*.exe
+.env*
+web/node_modules/
+web/dist/
+web/dist-next/
+*.log
